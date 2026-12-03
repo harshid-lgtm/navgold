@@ -433,7 +433,8 @@ button { font: inherit; }
 .hero__meta { display: inline-flex; align-items: center; gap: .45rem; color: var(--muted); font-size: .9rem; }
 .hero__meta .ico { width: 15px; height: 15px; }
 .hero--home { padding-bottom: clamp(2rem, 4vw, 3rem); }
-.hero--home .hero__title { font-size: clamp(2.5rem, 5.6vw, 4.6rem); }
+.hero--home .hero__inner { max-width: 76rem; }
+.hero--home .hero__title { font-size: clamp(2.4rem, 5vw, 4.1rem); }
 .hero--home .hero__lead { max-width: 47rem; }
 .hero--compact { padding-bottom: clamp(2rem, 4vw, 3.2rem); }
 .hero--compact .hero__title { font-size: clamp(2.2rem, 4.4vw, 3.4rem); }
