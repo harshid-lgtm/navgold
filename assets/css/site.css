@@ -1353,17 +1353,17 @@ body.cookie-open .mob-cta { display: none; }
   overflow: hidden;
 }
 .partner-caption {
-  margin: 0 auto clamp(1.1rem, 2.2vw, 1.7rem);
-  max-width: 46rem;
+  margin: 0 auto clamp(1.2rem, 2.4vw, 1.8rem);
+  max-width: 52rem;
   text-align: center;
-  font-size: .92rem;
-  line-height: 1.55;
-  color: var(--muted);
+  font-size: clamp(1.02rem, 1.3vw, 1.2rem);
+  line-height: 1.6;
+  color: var(--ink-2);
 }
 .partner-ticker {
   position: relative;
   overflow: hidden;
-  height: clamp(62px, 8vw, 86px);
+  height: clamp(64px, 8vw, 88px);
 }
 .partner-ticker__logo {
   position: absolute;
@@ -1372,7 +1372,7 @@ body.cookie-open .mob-cta { display: none; }
   width: clamp(150px, 16vw, 200px);
   height: auto;
   transform: translateY(-50%);
-  animation: ads-cross 13s linear infinite;
+  animation: ads-cross 14s linear infinite;
 }
 .partner-ticker:hover .partner-ticker__logo { animation-play-state: paused; }
 @keyframes ads-cross {
@@ -1386,3 +1386,4 @@ body.cookie-open .mob-cta { display: none; }
     transform: translate(-50%, -50%);
   }
 }
+
