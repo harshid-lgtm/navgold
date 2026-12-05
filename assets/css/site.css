@@ -1118,6 +1118,12 @@ body.cookie-open .mob-cta { display: none; }
   .header__tel .ico { width: 17px; height: 17px; }
 }
 
+/* The contact column sizes to its content, so the address street line stays
+   unbroken instead of wrapping mid-address at four-column widths. */
+@media (min-width: 1081px) {
+  .foot__cols { grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 1rem; }
+}
+
 @media (max-width: 900px) {
   .nav, .header__cta { display: none; }
   .burger { display: block; }
