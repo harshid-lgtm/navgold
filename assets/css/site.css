@@ -1275,32 +1275,19 @@ body.cookie-open .mob-cta { display: none; }
 .results { align-items: center; }
 
 /* ==========================================================================
-   Brand partners ticker (homepage)
+   Brand partners (homepage)
    ========================================================================== */
 .section--brands {
   background: var(--sand);
   border-block: 1px solid var(--line-2);
-  overflow: hidden;
 }
-.brand-ticker {
-  position: relative;
-  overflow: hidden;
-  padding-block: .25rem;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 5%, #000 95%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0, #000 5%, #000 95%, transparent 100%);
-}
-.brand-ticker__track {
+.brand-grid {
   display: flex;
-  width: max-content;
-  animation: brand-scroll 46s linear infinite;
-}
-.brand-ticker:hover .brand-ticker__track,
-.brand-ticker:focus-within .brand-ticker__track { animation-play-state: paused; }
-.brand-ticker__group {
-  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
-  padding: 0 1rem 0 0;
   margin: 0;
+  padding: 0;
   list-style: none;
 }
 .brand-chip {
@@ -1340,61 +1327,26 @@ body.cookie-open .mob-cta { display: none; }
   transform: translateY(-2px);
 }
 .brand-chip:hover img { filter: none; }
-@keyframes brand-scroll {
-  from { transform: translate3d(0, 0, 0); }
-  to { transform: translate3d(-50%, 0, 0); }
-}
+
 @media (max-width: 720px) {
   .brand-chip { width: 150px; height: 104px; }
   .brand-chip img { height: 40px; }
-  .brand-ticker__track { animation-duration: 32s; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .brand-ticker__track { animation: none; }
-  .brand-ticker { overflow-x: auto; }
 }
 
 /* ==========================================================================
-   Amazon Ads partner ticker (Advertising page)
+   Amazon Ads statement band (Advertising page)
    ========================================================================== */
 .section--partner {
   padding-block: clamp(1.6rem, 3vw, 2.4rem);
   border-block: 1px solid var(--line-2);
   background: #fff;
-  overflow: hidden;
 }
 .partner-caption {
-  margin: 0 auto clamp(1.2rem, 2.4vw, 1.8rem);
+  margin: 0 auto;
   max-width: 52rem;
   text-align: center;
   font-size: clamp(1.02rem, 1.3vw, 1.2rem);
   line-height: 1.6;
   color: var(--ink-2);
-}
-.partner-ticker {
-  position: relative;
-  overflow: hidden;
-  height: clamp(64px, 8vw, 88px);
-}
-.partner-ticker__logo {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  width: clamp(150px, 16vw, 200px);
-  height: auto;
-  transform: translateY(-50%);
-  animation: ads-cross 14s linear infinite;
-}
-.partner-ticker:hover .partner-ticker__logo { animation-play-state: paused; }
-@keyframes ads-cross {
-  from { left: 100%; }
-  to   { left: calc(-1 * clamp(150px, 16vw, 200px)); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .partner-ticker__logo {
-    animation: none;
-    left: 50%;
-    transform: translate(-50%, -50%);
-  }
 }
 
