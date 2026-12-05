@@ -104,6 +104,11 @@ button { font: inherit; }
 .skip:focus { left: 0; }
 
 .ico { width: 1.15em; height: 1.15em; flex: none; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
 
 /* ---------- type helpers ---------- */
 .eyebrow {
@@ -873,7 +878,7 @@ button { font: inherit; }
 .info__item { display: flex; gap: .9rem; align-items: flex-start; }
 .info__icon { color: var(--brand-600); flex: none; margin-top: .1rem; }
 .info__icon .ico { width: 26px; height: 26px; }
-.info__item h4 { margin: 0 0 .15rem; font-size: .98rem; }
+.info__item h3, .info__item h4 { margin: 0 0 .15rem; font-size: .98rem; letter-spacing: normal; }
 .info__item p { margin: 0; font-size: .92rem; color: var(--body); }
 .info__item p a { color: var(--brand-800); font-weight: 600; text-decoration: underline; text-decoration-color: var(--brand-200); text-underline-offset: 3px; }
 .info__hint { color: var(--muted) !important; font-size: .8rem !important; margin-top: .2rem !important; }
