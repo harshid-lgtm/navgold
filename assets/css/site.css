@@ -60,7 +60,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 1.5rem); overflow-x: clip; }
 body { overflow-x: clip; }
-section[id], div[id] { scroll-margin-top: calc(var(--header-h) + 1.5rem); }
+section[id], div[id], article[id] { scroll-margin-top: calc(var(--header-h) + 1.5rem); }
 body {
   margin: 0;
   background: var(--surface);
