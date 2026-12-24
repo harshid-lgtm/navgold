@@ -34,7 +34,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://navgold.org/services/custom-development/#service","name":"Custom Development","description":"Navgold sets up ERPNext, builds custom apps and AI agents, and connects ecommerce channels, suppliers and accounts. Based in Hatfield, working with businesses across the UK.","serviceType":"Software development","provider":{"@id":"https://navgold.org/#organization"},"areaServed":{"@type":"Country","name":"United Kingdom"},"url":"https://navgold.org/services/custom-development/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://navgold.org/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://navgold.org/services/"},{"@type":"ListItem","position":3,"name":"Custom Development","item":"https://navgold.org/services/custom-development/"}]}</script>
 <!-- /ld:page -->
-<link rel="stylesheet" href="../../assets/css/custom-development.css?v=20261224f">
+<link rel="stylesheet" href="../../assets/css/custom-development.css?v=20261224g">
 </head>
 <body class="page page-dev">
 <a class="skip" href="#main">Skip to content</a>
@@ -166,17 +166,26 @@
     <div class="cd-reprice">
       <div>
         <h3>Our own Repricer, built into ERPNext</h3>
-        <p>We’ve developed an Amazon repricer that works from the costs and margins already in your system, so there’s no separate tool to keep up to date.</p>
+        <p>We’ve developed an Amazon repricer that runs on the strategies you set. Each strategy uses the costs already in your system to work out your lowest and highest price.</p>
         <ul>
-          <li>Set the margin limits your prices should stay within.</li>
+          <li>Give one product separate strategies for FBA, Seller Fulfilled Prime and backorders.</li>
+          <li>For each strategy, choose the repricing rule, the costs, and the lowest and highest margin you’ll accept.</li>
+          <li>Save your usual strategies as a template and use it again.</li>
+          <li>Approve new price limits before they’re used.</li>
           <li>Freeze any product, or cap how often its price changes in a day.</li>
           <li>Run it in trial mode before it touches a live price.</li>
         </ul>
       </div>
       <div class="cd-chart">
-        <svg class="cd-art" viewBox="0 0 520 250" role="img" aria-label="Your price follows a competitor’s price down, stops at your lowest price, then rises again."><path d="M0 168H520V250H0z" fill="#ffe3e0"/><path d="M0 168H520" stroke="#b3261e" stroke-width="3"/><path d="M0 60L70 60L70 90L150 90L150 125L230 125L230 205L340 205L340 140L430 140L430 80L520 80" fill="none" stroke="#64708a" stroke-width="3" stroke-dasharray="8 7"/><path class="cd-ours" d="M0 72L86 72L86 102L166 102L166 137L246 137L246 168L356 168L356 152L446 152L446 92L520 92" pathLength="1" fill="none" stroke="#255ce0" stroke-width="7" stroke-linejoin="round" stroke-dasharray="1"/></svg>
-        <p class="cd-key"><span class="cd-k1">Your price</span><span class="cd-k2">Competitor</span><span class="cd-k3">Your lowest price</span></p>
-        <p class="cd-chart__note">Example only, not real prices.</p>
+        <p class="cd-strats__head">One product, three strategies</p>
+        <ul class="cd-strats">
+          <li class="cd-on"><strong>FBA</strong>Margin 10% to 25%</li>
+          <li><strong>Seller Fulfilled Prime</strong>Margin 12% to 30%</li>
+          <li><strong>Backorder</strong>Margin 15% to 35%</li>
+        </ul>
+        <svg class="cd-art" viewBox="0 0 520 250" role="img" aria-label="Your price follows a competitor’s price down, stops at your lowest price, then rises again but stays below your highest price."><path d="M0 22H520" stroke="#0e7490" stroke-width="3"/><path d="M0 168H520V250H0z" fill="#ffe3e0"/><path d="M0 168H520" stroke="#b3261e" stroke-width="3"/><path d="M0 60L70 60L70 90L150 90L150 125L230 125L230 205L340 205L340 140L430 140L430 80L520 80" fill="none" stroke="#64708a" stroke-width="3" stroke-dasharray="8 7"/><path class="cd-ours" d="M0 72L86 72L86 102L166 102L166 137L246 137L246 168L356 168L356 152L446 152L446 92L520 92" pathLength="1" fill="none" stroke="#255ce0" stroke-width="7" stroke-linejoin="round" stroke-dasharray="1"/></svg>
+        <p class="cd-key"><span class="cd-k1">Your price</span><span class="cd-k2">Competitor</span><span class="cd-k4">Your highest price</span><span class="cd-k3">Your lowest price</span></p>
+        <p class="cd-chart__note">The chart shows the FBA strategy. Example only, not real prices or margins.</p>
       </div>
     </div>
     <div class="cd-reprice cd-buy">
@@ -364,6 +373,6 @@
 </aside>
 <div class="mob-cta"><a class="btn btn--solid" href="../../contact/">Discuss your project</a><a class="btn btn--ghost" href="tel:+441707881863">Call us</a></div>
 <script src="../../assets/js/site.js" defer></script>
-<script src="../../assets/js/custom-development.js?v=20261224f" defer></script>
+<script src="../../assets/js/custom-development.js?v=20261224g" defer></script>
 </body>
 </html>
