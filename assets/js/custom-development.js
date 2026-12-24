@@ -74,7 +74,7 @@ if (tabs.length) {
 // Small loops only run while their drawing is on screen.
 onMotion(() => {
   const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('cd-play-art', e.isIntersecting)), { threshold: .2 });
-  document.querySelectorAll('.cd-works .cd-art, .cd-steps .cd-art, .cd-agent .cd-art, .cd-ecom .cd-art, .cd-kit .cd-art, .cd-ecom .cd-list, .cd-sky, .cd-contact .cd-art').forEach(a => io.observe(a));
+  document.querySelectorAll('.cd-works .cd-art, .cd-steps .cd-art, .cd-agent .cd-art, .cd-ecom .cd-art, .cd-kit .cd-art, .cd-who .cd-art, .cd-ecom .cd-list, .cd-sky, .cd-contact .cd-art').forEach(a => io.observe(a));
 });
 
 // Untidy paperwork straightens and flips into tidy tiles as you scroll.
