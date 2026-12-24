@@ -167,6 +167,47 @@ html:not(.motion) .cd *{animation:none!important;transition:none!important}
 .cd .cd-tile{height:190px}
 .cd .cd-trail__tabs button{font-size:.98rem}
 }
+.cd .cd-ecom{background:#fff4d1}
+.cd .cd-hub{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;align-items:center}
+.cd .cd-hub__side{display:grid;gap:28px}
+.cd .cd-hub__mid p{font:800 1.15rem var(--display);color:var(--ink);text-align:center;margin-top:8px}
+.cd .cd-chan h3{font-size:1.05rem;margin-bottom:10px}
+.cd .cd-chan ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cd .cd-hub__mid+.cd-hub__side .cd-chan ul{grid-template-columns:repeat(2,1fr)}
+.cd .cd-chan li{font-size:.95rem;line-height:1.3;font-weight:500;color:var(--ink);text-align:center;min-width:0}
+.cd .cd-chan small{display:block;font-size:.85rem;font-weight:400;color:var(--body)}
+.cd .cd-logo{display:grid;place-items:center;height:76px;margin-bottom:6px;background:#fff;border-radius:var(--r);transition:transform .2s}
+.cd .cd-chan li:hover .cd-logo{transform:translateY(-4px)}
+.cd .cd-logo svg{height:38px;max-width:78%}
+.cd .cd-logo img{width:78px;height:auto}
+.cd .cd-logo b{font:800 .95rem var(--display);letter-spacing:-.02em;color:#1c3c93}
+.cd .cd-logo--ebay svg,.cd .cd-logo--walmart svg{height:66px}
+.cd .cd-logo--lightspeed svg{height:auto;width:78%}
+.cd .cd-hub__note{margin-top:32px;font-size:.95rem;max-width:74ch}
+.cd .cd-reprice{display:grid;grid-template-columns:1fr 1.1fr;gap:32px clamp(32px,5vw,72px);align-items:center;margin-top:56px;padding:clamp(24px,4vw,48px);background:#fff;border-radius:var(--r)}
+.cd .cd-reprice h3{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.15}
+.cd .cd-reprice h3+p{margin:14px 0}
+.cd .cd-reprice ul{padding-left:1.2em;display:grid;gap:8px}
+.cd .cd-key{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:12px;color:var(--ink);font-weight:500}
+.cd .cd-key span:before{content:"";display:inline-block;width:22px;margin-right:8px;vertical-align:middle;border-top:5px solid var(--blue)}
+.cd .cd-key .cd-k2:before{border-top:3px dashed #64708a}
+.cd .cd-key .cd-k3:before{border-top:3px solid var(--red)}
+.cd .cd-chart__note{font-size:.95rem}
+@keyframes cd-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.cd .cd-play-art .cd-ours,.cd .cd-play-art.cd-ours{animation:cd-draw 3.5s ease-in-out both}
+.cd .cd-links{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,5vw,72px);margin-top:48px}
+.cd .cd-links li{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center}
+.cd .cd-links p{margin-top:8px}
+@media(max-width:900px){
+.cd .cd-hub,.cd .cd-reprice,.cd .cd-links{grid-template-columns:minmax(0,1fr)}
+.cd .cd-hub__mid{width:min(300px,100%);margin-inline:auto}
+}
+@media(max-width:600px){
+.cd .cd-links li{grid-template-columns:96px 1fr;gap:18px}
+}
+@media(min-width:901px){
+.cd .cd-chan li{min-height:124px}
+}
 .cd{padding-top:var(--header-h);font:400 1.0625rem/1.6 var(--text);color:var(--body);background:#fff}
 .cd address{font-style:normal;display:grid;gap:6px;margin-top:28px}
 .cd .cd-kicker{font:700 1.1rem var(--display);color:#ffe08a;margin:0 0 14px}
