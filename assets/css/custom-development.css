@@ -107,8 +107,7 @@ html:not(.motion) .cd *{animation:none!important;transition:none!important}
 .cd .cd-play-art .cd-l3{animation-delay:1.8s}
 .cd .cd-grow{transform-box:fill-box;transform-origin:bottom}
 .cd .cd-play-art .cd-grow{animation:cd-grow 1.2s cubic-bezier(.2,.8,.2,1)}
-.cd .cd-works{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:56px 40px}
-.cd .cd-works li{grid-column:span 2}
+.cd .cd-works{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:56px 32px}
 .cd .cd-works .cd-art,.cd .cd-steps .cd-art{height:220px;margin-bottom:20px}
 .cd .cd-works p,.cd .cd-steps p{margin-top:8px;max-width:36em}
 .cd .cd-steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:40px 32px}
@@ -129,6 +128,24 @@ html:not(.motion) .cd *{animation:none!important;transition:none!important}
 .cd .cd-tile__back .cd-art{max-height:130px}
 .cd .cd-tile__back p{font-size:1rem;line-height:1.45;margin-top:6px}
 .cd .cd-tile__back .cd-rep{color:var(--deep);font-weight:600}
+.cd .cd-agent{background:#172f74;color:#dbe7fe}
+.cd .cd-agent h2,.cd .cd-agent h3,.cd .cd-agent strong{color:#fff}
+.cd .cd-agent__in{display:grid;grid-template-columns:1fr 1.15fr;gap:32px clamp(32px,5vw,72px);align-items:center}
+.cd .cd-agent__in p{margin-top:20px;max-width:34em}
+.cd .cd-agent__eg{margin-top:48px;padding-top:28px;border-top:1px solid #6094f8}
+.cd .cd-agent__steps{list-style:none;counter-reset:a;display:grid;grid-template-columns:repeat(4,1fr);gap:24px 32px;margin-top:20px}
+.cd .cd-agent__steps li{counter-increment:a}
+.cd .cd-agent__steps li:before{content:counter(a) ". ";font-weight:700;color:#ffc933}
+@keyframes cd-mail{0%{transform:none;opacity:1}40%{transform:translate(104px,60px);opacity:1}46%,100%{transform:translate(118px,68px);opacity:0}}
+@keyframes cd-order{0%,40%{transform:translate(-130px,-75px);opacity:0}46%{transform:translate(-118px,-68px);opacity:1}82%,100%{transform:none;opacity:1}}
+@keyframes cd-tick{0%,84%{transform:scale(0)}90%{transform:scale(1.25)}94%,100%{transform:none}}
+.cd .cd-tick{transform-box:fill-box;transform-origin:center}
+.cd .cd-play-art .cd-mail{animation:cd-mail 6s ease-in-out 4 both}
+.cd .cd-play-art .cd-order{animation:cd-order 6s ease-in-out 4 both}
+.cd .cd-play-art .cd-tick{animation:cd-tick 6s ease-out 4 both}
+@media(max-width:900px){
+.cd .cd-agent__in{grid-template-columns:minmax(0,1fr)}
+}
 @media(min-width:901px) and (min-height:700px){
 .cd .cd-pinned{height:270vh;padding-block:0 0;position:relative;margin-bottom:0}
 .cd .cd-pinned .cd-sort__pin{position:sticky;top:var(--header-h);height:calc(100vh - var(--header-h));display:flex;align-items:center;overflow:hidden}
@@ -143,12 +160,10 @@ html:not(.motion) .cd *{animation:none!important;transition:none!important}
 .cd .cd-hero__in{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "journey" "trail";gap:24px}
 .cd .cd-view{margin-inline:calc(-1*clamp(1.15rem,4vw,3.25rem));margin-top:0;overflow-x:clip}
 .cd .cd-town{width:1100px;transition:transform .9s cubic-bezier(.4,0,.2,1)}
-.cd .cd-works li{grid-column:span 3}
-.cd .cd-steps,.cd .cd-tiles{grid-template-columns:1fr 1fr}
+.cd .cd-works,.cd .cd-steps,.cd .cd-tiles,.cd .cd-agent__steps{grid-template-columns:1fr 1fr}
 }
 @media(max-width:600px){
-.cd .cd-works li{grid-column:1/-1}
-.cd .cd-steps,.cd .cd-tiles{grid-template-columns:minmax(0,1fr)}
+.cd .cd-works,.cd .cd-steps,.cd .cd-tiles,.cd .cd-agent__steps{grid-template-columns:minmax(0,1fr)}
 .cd .cd-tile{height:190px}
 .cd .cd-trail__tabs button{font-size:.98rem}
 }
@@ -157,7 +172,7 @@ html:not(.motion) .cd *{animation:none!important;transition:none!important}
 .cd .cd-kicker{font:700 1.1rem var(--display);color:#ffe08a;margin:0 0 14px}
 .cd .cd-contact__in .cd-art{max-width:460px;margin-inline:auto}
 .cd .cd-trademark{margin-top:48px;font-size:.95rem}
-.page-dev .site-header{background:#fff;border-bottom:1px solid #cfd8e6}
 .cd .cd-shell{width:min(1180px,100%);padding-inline:var(--gutter)}
 .cd a:not(.cd-btn){text-decoration:underline}
 .cd .cd-view{margin-top:0}
+.page-dev .site-header{background:#fff;border-bottom:1px solid #cfd8e6}
