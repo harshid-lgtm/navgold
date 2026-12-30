@@ -1,4 +1,10 @@
-User-Agent: *
-Allow: /
+# robots.txt for https://navgold.org/
+#
+# Everything public is open to search engines and AI assistants.
+# Do not add /blog/, /team/ or /case-studies/ here while they are set to
+# noindex: crawlers must be able to open a page to see its noindex tag.
+
+User-agent: *
+Disallow: /README.md
 
 Sitemap: https://navgold.org/sitemap.xml
